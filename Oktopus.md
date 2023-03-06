@@ -1,6 +1,4 @@
-March 6, 2023.
-
-MVP:
+**MVP:**
 
 * Comunicação com IoT seguindo o protocolo TR-369.
 * Capacidade de extrair informações dos dispositivos.
@@ -9,7 +7,7 @@ MVP:
 * MQTT com certificado TLS e autenticação com servidor por usuário e senha.
 * Atualização de firmware.
 
-Ideal:
+**Ideal:**
 
 * Salvar informações de dispositivos em banco de dados.
 * API documentada.
