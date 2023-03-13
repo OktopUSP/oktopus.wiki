@@ -19,3 +19,7 @@
 * Rodar em Kubernetes.
 * Operações de CRUD nos dispositivos.
 
+**Financeiro:**
+* GitHhub sponsor
+* Buy me a coffee
+* Serviço API
