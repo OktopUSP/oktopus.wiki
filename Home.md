@@ -1,6 +1,6 @@
 **MVP:**
 
-* Comunicação com IoT seguindo o protocolo TR-369.
+* Comunicação com IoT seguindo o protocolo TR-369. OK
 * Capacidade de extrair informações dos dispositivos.
 * Comunicação por WebRTC.
 * Visualização de informações e comunicação por WebRTC em mobile.
@@ -9,7 +9,7 @@
 
 **Ideal:**
 
-* Salvar informações de dispositivos em banco de dados.
+* Salvar informações de dispositivos em banco de dados. OK
 * API documentada.
 * Hospedagem completa na nuvem.
 * WebRTC com mais de duas pessoas.
