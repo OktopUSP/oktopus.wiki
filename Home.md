@@ -1,7 +1,7 @@
 **MVP:**
 
 * Comunicação com IoT seguindo o protocolo TR-369. OK
-* Capacidade de extrair informações dos dispositivos.
+* Capacidade de extrair informações dos dispositivos. OK
 * Comunicação por WebRTC.
 * Visualização de informações e comunicação por WebRTC em mobile.
 * MQTT com certificado TLS e autenticação com servidor por usuário e senha.
