@@ -17,7 +17,7 @@
 * Testes unitários no backend.
 * Atualização de firmware em massa.
 * Rodar em Kubernetes.
-* Operações de CRUD nos dispositivos.
+* Operações de CRUD nos dispositivos. OK
 
 **Financeiro:**
 * GitHhub sponsor
