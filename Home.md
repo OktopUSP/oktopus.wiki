@@ -10,7 +10,7 @@
 **Ideal:**
 
 * Salvar informações de dispositivos em banco de dados. OK
-* API documentada.
+* API documentada. OK
 * Hospedagem completa na nuvem.
 * WebRTC com mais de duas pessoas.
 * Autenticação de usuários.
