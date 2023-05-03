@@ -13,7 +13,7 @@
 * API documentada. OK
 * Hospedagem completa na nuvem.
 * WebRTC com mais de duas pessoas.
-* Autenticação de usuários.
+* Autenticação de usuários. OK
 * Testes unitários no backend.
 * Atualização de firmware em massa.
 * Rodar em Kubernetes.
