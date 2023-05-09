@@ -4,7 +4,8 @@
 * Capacidade de extrair informações dos dispositivos. ✅
 * Comunicação por WebRTC.
 * Visualização de informações e comunicação por WebRTC em mobile.
-* MQTT com certificado TLS e autenticação com servidor por usuário e senha.
+* MQTT com certificado TLS. ❌ Dispositivo de teste não suporta
+* Autenticação no broker por usuário e senha (RBAC). ✅  
 * Atualização de firmware.
 
 **Ideal:**
