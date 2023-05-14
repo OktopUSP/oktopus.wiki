@@ -3,7 +3,8 @@
 * Comunicação com IoT seguindo o protocolo TR-369. ✅
 * Capacidade de extrair informações dos dispositivos. ✅
 * Comunicação por WebRTC.
-* Visualização de informações e comunicação por WebRTC em mobile.
+* Comunicação por WebRTC em mobile.
+* Responsividade para visualização de informações em mobile.
 * MQTT com certificado TLS. ❌ [Dispositivo de teste não possui suporte] Documentação: https://usp.technology/specification/index.htm#sec:trusted-certificate-authorities (Ainda em análise)
 * Autenticação no broker por usuário e senha (RBAC). ✅  
 * Atualização de firmware.
