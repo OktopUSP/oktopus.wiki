@@ -5,7 +5,10 @@
 * Comunicação por WebRTC.
 * Comunicação por WebRTC em mobile.
 * Responsividade para visualização de informações em mobile.
-* MQTT com certificado TLS. ❌ [Dispositivo de teste não possui suporte] Documentação: https://usp.technology/specification/index.htm#sec:trusted-certificate-authorities (Ainda em análise)
+* MQTT com certificado TLS. ❌ [Dispositivo de teste não possui suporte] Documentação: https://usp.technology/specification/index.htm#sec:trusted-certificate-authorities
+log obuspa:
+![image](https://github.com/leandrofars/oktopus/assets/83298718/7526ae77-4bee-4f49-b17c-4a14e9897ad1)
+
 * Autenticação no broker por usuário e senha (RBAC). ✅  
 * Atualização de firmware.
 
@@ -13,7 +16,7 @@
 
 * Salvar informações de dispositivos em banco de dados. ✅
 * API documentada. ✅
-* Hospedagem completa na nuvem.
+* Hospedagem completa na nuvem.✅
 * WebRTC com mais de duas pessoas.
 * Autenticação de usuários. ✅
 * Testes unitários no backend.
