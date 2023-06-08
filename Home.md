@@ -7,6 +7,7 @@
 * Responsividade para visualização de informações em mobile.
 * MQTT com certificado TLS. ❌ [Dispositivo de teste não possui suporte] Documentação: https://usp.technology/specification/index.htm#sec:trusted-certificate-authorities
 log obuspa:
+
 ![image](https://github.com/leandrofars/oktopus/assets/83298718/7526ae77-4bee-4f49-b17c-4a14e9897ad1)
 
 * Autenticação no broker por usuário e senha (RBAC). ✅  
