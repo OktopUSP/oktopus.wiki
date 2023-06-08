@@ -4,7 +4,7 @@
 * Capacidade de extrair informações dos dispositivos. ✅
 * Comunicação por WebRTC.
 * Comunicação por WebRTC em mobile.
-* Responsividade para visualização de informações em mobile.
+* Responsividade para visualização de informações em mobile. ✅
 * MQTT com certificado TLS. ❌ [Dispositivo de teste não possui suporte] Documentação: https://usp.technology/specification/index.htm#sec:trusted-certificate-authorities
 log obuspa:
 
