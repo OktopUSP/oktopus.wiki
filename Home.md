@@ -29,3 +29,7 @@ log obuspa:
 * GitHhub sponsor
 * Buy me a coffee
 * Serviço API
+
+**Gastos:**
+* Junho: R$2,87
+* Julho: R$81,25 
