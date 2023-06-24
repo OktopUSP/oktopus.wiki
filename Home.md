@@ -11,7 +11,9 @@ log obuspa:
 ![image](https://github.com/leandrofars/oktopus/assets/83298718/7526ae77-4bee-4f49-b17c-4a14e9897ad1)
 
 * Autenticação no broker por usuário e senha (RBAC). ✅  
-* Atualização de firmware.
+* Atualização de firmware. ❌ [Dispositivo de teste não possui suporte]
+![Screenshot from 2023-06-24 08-44-45](https://github.com/leandrofars/oktopus/assets/83298718/d7c4370b-9edb-46f7-9ac2-5d20c23705a1)
+
 
 **Ideal:**
 
