@@ -35,3 +35,4 @@ log obuspa:
 **Gastos:**
 * Junho: R$2,87
 * Julho: R$81,25 
+* Agosto: R$3,10
