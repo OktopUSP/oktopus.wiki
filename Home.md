@@ -1,3 +1,7 @@
+#  ❌ Deprecated  ❌
+
+For up-to-date information relate to [Official Documentation](https://docs.oktopus.app.br)
+
 **MVP:**
 
 * Comunicação com IoT seguindo o protocolo TR-369. ✅
